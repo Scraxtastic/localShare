@@ -1,7 +1,9 @@
 LocalShare – Setup and Run
 ==========================
 
-Simple local text sharing over WebSockets. The frontend auto-sends your edits (100 ms debounce) and updates when it receives `{ text: "..." }` messages; the backend broadcasts to every client except the sender.
+Simple network text sharing over WebSockets. It uses NO Authentication and should therefore only be used in local networks. 
+This Application is not designed to be secure, just to deliver the shared messages directly between devices in a private local network.
+Use at your own risk.
 
 Prerequisites
 - Node.js 18+ and npm
